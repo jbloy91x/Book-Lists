@@ -4,7 +4,6 @@ Books to read next. Source tracks where each pick came from: Skippy's recommenda
 
 | Title | Source | Notes |
 |---|---|---|
-| Streets of Laredo | Skippy | McMurtry; Lonesome Dove was a 10 |
 | Brut | Josh | Sam Tallent's new hitman thriller, out Sep 22 2026 |
 | Scion | Josh | Standalone cyberpunk thriller (not Hierarchy #3); 'John Wick meets Blade Runner', 240pp, out Sep 2026 |
 | The Talisman | Josh | Talisman #1; King/Straub, series finale out Oct 6 2026 |
