@@ -3,7 +3,7 @@
 A running list of every book Josh finishes, with his rating, completion date, and whether he listened or read it.
 
 <!-- STATS -->
-**454 books** · 282 read · 172 listened · Average rating: 7.5/10 (454 rated)
+**455 books** · 282 read · 173 listened · Average rating: 7.5/10 (455 rated)
 <!-- /STATS -->
 
 | Title | Rating (out of 10) | Date completed | Listen/Read | Author | Genre | Published |
@@ -462,3 +462,4 @@ A running list of every book Josh finishes, with his rating, completion date, an
 | The Outsiders | 7 | 2004 | Read | S.E. Hinton | Classics | 1967 |
 | Prince of Thorns | 7 | 2013 | Read | Mark Lawrence | Grimdark Fantasy | 2011 |
 | A Trade of Blood | 8 | 2026 | Read | Robert Jackson Bennett | Mystery | 2026 |
+| Streets of Laredo | 7 | 2026 | Listen | Larry McMurtry | Western | 1993 |
