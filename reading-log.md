@@ -3,7 +3,7 @@
 A running list of every book Josh finishes, with his rating, completion date, and whether he listened or read it.
 
 <!-- STATS -->
-**455 books** · 282 read · 173 listened · Average rating: 7.5/10 (455 rated)
+**458 books** · 285 read · 173 listened · Average rating: 7.5/10 (458 rated)
 <!-- /STATS -->
 
 | Title | Rating (out of 10) | Date completed | Listen/Read | Author | Genre | Published |
@@ -463,3 +463,6 @@ A running list of every book Josh finishes, with his rating, completion date, an
 | Prince of Thorns | 7 | 2013 | Read | Mark Lawrence | Grimdark Fantasy | 2011 |
 | A Trade of Blood | 8 | 2026 | Read | Robert Jackson Bennett | Mystery | 2026 |
 | Streets of Laredo | 7 | 2026 | Listen | Larry McMurtry | Western | 1993 |
+| Hatchet | 8 | 2002 | Read | Gary Paulsen | Children's | 1986 |
+| The River | 7 | 2002 | Read | Gary Paulsen | Children's | 1991 |
+| Brian's Winter | 7 | 2002 | Read | Gary Paulsen | Children's | 1996 |
