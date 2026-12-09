@@ -3,7 +3,7 @@
 A running list of every book Josh finishes, with his rating, completion date, and whether he listened or read it.
 
 <!-- STATS -->
-**458 books** · 285 read · 173 listened · Average rating: 7.5/10 (458 rated)
+**459 books** · 286 read · 173 listened · Average rating: 7.5/10 (459 rated)
 <!-- /STATS -->
 
 | Title | Rating (out of 10) | Date completed | Listen/Read | Author | Genre | Published |
@@ -466,3 +466,4 @@ A running list of every book Josh finishes, with his rating, completion date, an
 | Hatchet | 8 | 2002 | Read | Gary Paulsen | Children's | 1986 |
 | The River | 7 | 2002 | Read | Gary Paulsen | Children's | 1991 |
 | Brian's Winter | 7 | 2002 | Read | Gary Paulsen | Children's | 1996 |
+| Berserk Deluxe Edition Volume 1 | 7 | 2026 | Read | Kentaro Miura | Manga | 1990 |
