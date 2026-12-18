@@ -62,3 +62,4 @@ Books to read next. Source tracks where each pick came from: Skippy's recommenda
 | The Perfect Run | Josh | Maxime J. Durand; time-loop LitRPG, listen — Summerer narrates |
 | Malice | Josh | John Gwynne; The Faithful and the Fallen #1, epic fantasy — physical copy from a friend |
 | The Priory of the Orange Tree | Skippy | Samantha Shannon; standalone epic fantasy, dragons, 2019, listen — Liyah Summers narrates (25h 52m) |
+| A Short Stay in Hell | Josh | Steven L. Peck; existential horror novella, hell as an infinite library, ~130pp, read — predicted 8, maybe 9 |
