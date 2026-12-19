@@ -65,3 +65,4 @@ Books to read next. Source tracks where each pick came from: Skippy's recommenda
 | A Short Stay in Hell | Josh | Steven L. Peck; existential horror novella, hell as an infinite library, ~130pp, read — predicted 8, maybe 9 |
 | There Is No Antimemetics Division | Josh | qntm (Sam Hughes); concept-horror sci-fi, memory-eating entities, read — predicted 8, maybe 9 |
 | Piranesi | Josh | Susanna Clarke; dreamy literary fantasy novella, infinite house/statues/ocean, read |
+| Aurora | Skippy | Kim Stanley Robinson; generation-ship hard SF, his most character-driven big novel — predicted 8 |
