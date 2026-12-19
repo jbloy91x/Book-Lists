@@ -66,3 +66,6 @@ Books to read next. Source tracks where each pick came from: Skippy's recommenda
 | There Is No Antimemetics Division | Josh | qntm (Sam Hughes); concept-horror sci-fi, memory-eating entities, read — predicted 8, maybe 9 |
 | Piranesi | Josh | Susanna Clarke; dreamy literary fantasy novella, infinite house/statues/ocean, read |
 | Aurora | Skippy | Kim Stanley Robinson; generation-ship hard SF, his most character-driven big novel — predicted 8 |
+| Lord of Light | Skippy | Roger Zelazny; foundational mythic SF, predicted 9 |
+| The Broken Sword | Skippy | Poul Anderson; grim Norse fantasy, proto-grimdark, predicted 8–9 |
+| A Deepness in the Sky | Skippy | Vernor Vinge; Fire Upon the Deep prequel, predicted 8–9 |
