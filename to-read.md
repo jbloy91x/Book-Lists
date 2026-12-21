@@ -69,3 +69,4 @@ Books to read next. Source tracks where each pick came from: Skippy's recommenda
 | Lord of Light | Skippy | Roger Zelazny; foundational mythic SF, predicted 9 |
 | The Broken Sword | Skippy | Poul Anderson; grim Norse fantasy, proto-grimdark, predicted 8–9 |
 | A Deepness in the Sky | Skippy | Vernor Vinge; Fire Upon the Deep prequel, predicted 8–9 |
+| The Sword of Kaigen | Josh | M.L. Wang; standalone epic fantasy, elemental warrior clan, listen — predicted 8, maybe 9 |
