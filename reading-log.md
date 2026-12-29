@@ -3,7 +3,7 @@
 A running list of every book Josh finishes, with his rating, completion date, and whether he listened or read it.
 
 <!-- STATS -->
-**461 books** · 286 read · 175 listened · Average rating: 7.5/10 (461 rated)
+**461 books** · 286 read · 175 listened · Average rating: 7.5/10 (461 rated) · 6 rereads
 <!-- /STATS -->
 
 | Title | Rating (out of 10) | Date completed | Listen/Read | Author | Genre | Published |
@@ -469,3 +469,16 @@ A running list of every book Josh finishes, with his rating, completion date, an
 | Berserk Deluxe Edition Volume 1 | 7 | 2026 | Read | Kentaro Miura | Manga | 1990 |
 | Undaunted Courage | 8 | 2026 | Listen | Stephen Ambrose | Nonfiction | 1996 |
 | Son of the Black Sword | 7 | 2026-12-19 | Listen | Larry Correia | Epic Fantasy | 2015 |
+
+## Rereads
+
+Books Josh revisited after a first finish already logged above. One row per book stays in the main log; rereads live here so yearly finishes stay visible without inflating the unique-title count.
+
+| Title | Rating (out of 10) | Date completed | Listen/Read | Author | Genre | Published |
+|---|---|---|---|---|---|---|
+| The Final Empire | 8 | 2026 | Listen | Brandon Sanderson | Epic Fantasy | 2006 |
+| The Well of Ascension | 8 | 2026 | Listen | Brandon Sanderson | Epic Fantasy | 2007 |
+| The Hero of Ages | 9 | 2026 | Listen | Brandon Sanderson | Epic Fantasy | 2008 |
+| The Alloy of Law | 8 | 2026 | Listen | Brandon Sanderson | Epic Fantasy | 2011 |
+| Shadows of Self | 8 | 2026 | Listen | Brandon Sanderson | Epic Fantasy | 2015 |
+| The Bands of Mourning | 8 | 2026 | Listen | Brandon Sanderson | Epic Fantasy | 2016 |
