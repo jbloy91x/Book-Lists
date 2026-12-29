@@ -70,3 +70,11 @@ Books to read next. Source tracks where each pick came from: Skippy's recommenda
 | The Broken Sword | Skippy | Poul Anderson; grim Norse fantasy, proto-grimdark, predicted 8–9 |
 | A Deepness in the Sky | Skippy | Vernor Vinge; Fire Upon the Deep prequel, predicted 8–9 |
 | The Sword of Kaigen | Josh | M.L. Wang; standalone epic fantasy, elemental warrior clan, listen — predicted 8, maybe 9 |
+| Shane | Skippy | Jack Schaefer; classic western, ~160pp, read — predicted 8–9, short-book pick for 2027 goal |
+| The Ox-Bow Incident | Skippy | Walter Van Tilburg Clark; dark western, ~225pp, read — predicted 8–9, short-book pick for 2027 goal |
+| Nine Princes in Amber | Skippy | Roger Zelazny; Chronicles of Amber #1, ~175pp, read — predicted 8, short-book pick for 2027 goal |
+| The Stars My Destination | Skippy | Alfred Bester; foundational SF revenge novel, ~255pp, read — predicted 8–9, short-book pick for 2027 goal |
+| The Forever War | Skippy | Joe Haldeman; military SF classic, ~280pp, read — predicted 8, short-book pick for 2027 goal |
+| Childhood's End | Skippy | Arthur C. Clarke; first-contact classic, ~215pp, read — predicted 8, short-book pick for 2027 goal |
+| Ring Shout | Skippy | P. Djèlí Clark; horror-western novella, ~190pp, read — predicted 8, short-book pick for 2027 goal |
+| This Is How You Lose the Time War | Skippy | Amal El-Mohtar & Max Gladstone; epistolary time-war novella, ~210pp, read — predicted 7–8, short-book pick for 2027 goal |
