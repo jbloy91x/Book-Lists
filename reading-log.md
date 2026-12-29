@@ -3,7 +3,7 @@
 A running list of every book Josh finishes, with his rating, completion date, and whether he listened or read it.
 
 <!-- STATS -->
-**461 books** · 286 read · 175 listened · Average rating: 7.5/10 (461 rated) · 6 rereads
+**461 books** · 286 read · 175 listened · Average rating: 7.5/10 (461 rated) · 17 rereads
 <!-- /STATS -->
 
 | Title | Rating (out of 10) | Date completed | Listen/Read | Author | Genre | Published |
@@ -482,3 +482,14 @@ Books Josh revisited after a first finish already logged above. One row per book
 | The Alloy of Law | 8 | 2026 | Listen | Brandon Sanderson | Epic Fantasy | 2011 |
 | Shadows of Self | 8 | 2026 | Listen | Brandon Sanderson | Epic Fantasy | 2015 |
 | The Bands of Mourning | 8 | 2026 | Listen | Brandon Sanderson | Epic Fantasy | 2016 |
+| The Watchmen | 10 |  | Listen | Alan Moore | Graphic Novel | 1986 |
+| The Great Gatsby | 10 |  | Listen | F. Scott Fitzgerald | Classics | 1925 |
+| Slaughterhouse-Five | 10 |  | Listen | Kurt Vonnegut | Sci-Fi | 1969 |
+| Deadhouse Gates | 10 |  | Listen | Steven Erikson | Epic Fantasy | 2000 |
+| Changes | 10 |  | Listen | Jim Butcher | Urban Fantasy | 2010 |
+| The Gunslinger | 10 |  | Listen | Stephen King | Epic Fantasy | 1982 |
+| The White Rose | 10 |  | Read | Glen Cook | Grimdark Fantasy | 1985 |
+| Ender's Game | 10 |  | Listen | Orson Scott Card | Sci-Fi | 1985 |
+| The Blacktongue Thief | 10 |  | Listen | Christopher Buehlman | Epic Fantasy | 2021 |
+| The Hobbit | 10 |  | Listen | J.R.R. Tolkien | Epic Fantasy | 1937 |
+| Kitchen Confidential: Adventures in the Culinary Underbelly | 10 |  | Listen | Anthony Bourdain | Memoir | 2000 |
