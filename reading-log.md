@@ -261,8 +261,8 @@ A running list of every book Josh finishes, with his rating, completion date, an
 | Theft of Swords | 7 | 2014 | Listen | Michael J. Sullivan | Epic Fantasy | 2011 | 600 |
 | Rise of Empire | 7 | 2014 | Listen | Michael J. Sullivan | Epic Fantasy | 2011 | 656 |
 | Heir of Novron | 7 | 2014 | Listen | Michael J. Sullivan | Epic Fantasy | 2012 | 960 |
-| The Devil You Know | 7 | 2014 | Read | Richard Kadrey | Urban Fantasy | 2012 | 464 |
-| Vicious Cycle | 7 | 2014 | Read | Richard Kadrey | Urban Fantasy | 2020 | 496 |
+| The Devil You Know | 7 | 2014 | Read | Mike Carey | Urban Fantasy | 2006 | 464 |
+| Vicious Circle | 7 | 2014 | Read | Mike Carey | Urban Fantasy | 2006 | 496 |
 | Sandman Slim | 7 | 2014 | Read | Richard Kadrey | Urban Fantasy | 2009 | 416 |
 | Kill the Dead | 7 | 2015 | Read | Richard Kadrey | Urban Fantasy | 2010 | 464 |
 | A Short History of Nearly Everything | 7 | 2013 | Read | Bill Bryson | Science | 2003 | 592 |
