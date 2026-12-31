@@ -3,7 +3,7 @@
 A running list of every book Josh finishes, with his rating, completion date, and whether he listened or read it.
 
 <!-- STATS -->
-**461 books** · 286 read · 175 listened · Average rating: 7.5/10 (461 rated) · 17 rereads · 236,505 pages
+**463 books** · 288 read · 175 listened · Average rating: 7.5/10 (463 rated) · 17 rereads · 237,116 pages
 <!-- /STATS -->
 
 | Title | Rating (out of 10) | Date completed | Listen/Read | Author | Genre | Published | Pages |
@@ -469,6 +469,8 @@ A running list of every book Josh finishes, with his rating, completion date, an
 | Berserk Deluxe Edition Volume 1 | 7 | 2026 | Read | Kentaro Miura | Manga | 1990 | 696 |
 | Undaunted Courage | 8 | 2026 | Listen | Stephen Ambrose | Nonfiction | 1996 | 528 |
 | Son of the Black Sword | 7 | 2026-12-19 | Listen | Larry Correia | Epic Fantasy | 2015 | 432 |
+| Between a Rock and a Hard Place | 8 | 2007 | Read | Aron Ralston | Memoir | 2004 | 368 |
+| No Excuses | 8 | 2007 | Read | Kyle Maynard | Memoir | 2005 | 243 |
 
 ## Rereads
 
