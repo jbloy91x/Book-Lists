@@ -79,3 +79,4 @@ Books to read next. Source tracks where each pick came from: Skippy's recommenda
 | Ring Shout | Skippy | P. Djèlí Clark; horror-western novella, ~190pp, read — predicted 8, short-book pick for 2027 goal |
 | This Is How You Lose the Time War | Skippy | Amal El-Mohtar & Max Gladstone; epistolary time-war novella, ~210pp, read — predicted 7–8, short-book pick for 2027 goal |
 | Operation Bounce House | Josh | Matt Dinniman; listen — Josh flagged 2026-12-30 as a good listen for 2027 |
+| Neuromancer | Josh | William Gibson; cyberpunk classic, ~270pp, read — Josh started it once but the library copy was due back before he finished; predicted 7–8 |
