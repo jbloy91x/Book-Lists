@@ -80,3 +80,5 @@ Books to read next. Source tracks where each pick came from: Skippy's recommenda
 | This Is How You Lose the Time War | Skippy | Amal El-Mohtar & Max Gladstone; epistolary time-war novella, ~210pp, read — predicted 7–8, short-book pick for 2027 goal |
 | Operation Bounce House | Josh | Matt Dinniman; listen — Josh flagged 2026-12-30 as a good listen for 2027 |
 | Neuromancer | Josh | William Gibson; cyberpunk classic, ~270pp, read — Josh started it once but the library copy was due back before he finished; predicted 7–8 |
+| The Crossing | Josh | Cormac McCarthy; Border Trilogy #2, read — Josh asked to add 2027-01-01 while reading All the Pretty Horses |
+| Cities of the Plain | Josh | Cormac McCarthy; Border Trilogy #3, read — Josh asked to add 2027-01-01 while reading All the Pretty Horses |
