@@ -3,7 +3,7 @@
 A running list of every book Josh finishes, with his rating, completion date, and whether he listened or read it.
 
 <!-- STATS -->
-**464 books** · 289 read · 175 listened · Average rating: 7.5/10 (464 rated) · 17 rereads · 237,418 pages
+**466 books** · 291 read · 175 listened · Average rating: 7.5/10 (466 rated) · 17 rereads · 238,090 pages
 <!-- /STATS -->
 
 | Title | Rating (out of 10) | Date completed | Listen/Read | Author | Genre | Published | Pages |
@@ -472,6 +472,8 @@ A running list of every book Josh finishes, with his rating, completion date, an
 | Between a Rock and a Hard Place | 8 | 2007 | Read | Aron Ralston | Memoir | 2004 | 368 |
 | No Excuses | 8 | 2007 | Read | Kyle Maynard | Memoir | 2005 | 243 |
 | All the Pretty Horses | 9 | 2027-01-01 | Read | Cormac McCarthy | Western | 1992 | 302 |
+| I Hope They Serve Beer in Hell | 7 | 2008 | Read | Tucker Max | Memoir | 2006 | 304 |
+| Assholes Finish First | 7 | 2010 | Read | Tucker Max | Memoir | 2010 | 368 |
 
 ## Rereads
 
