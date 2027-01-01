@@ -3,7 +3,7 @@
 A running list of every book Josh finishes, with his rating, completion date, and whether he listened or read it.
 
 <!-- STATS -->
-**466 books** · 291 read · 175 listened · Average rating: 7.5/10 (466 rated) · 17 rereads · 238,090 pages
+**469 books** · 294 read · 175 listened · Average rating: 7.5/10 (469 rated) · 17 rereads · 239,306 pages
 <!-- /STATS -->
 
 | Title | Rating (out of 10) | Date completed | Listen/Read | Author | Genre | Published | Pages |
@@ -474,6 +474,9 @@ A running list of every book Josh finishes, with his rating, completion date, an
 | All the Pretty Horses | 9 | 2027-01-01 | Read | Cormac McCarthy | Western | 1992 | 302 |
 | I Hope They Serve Beer in Hell | 7 | 2008 | Read | Tucker Max | Memoir | 2006 | 304 |
 | Assholes Finish First | 7 | 2010 | Read | Tucker Max | Memoir | 2010 | 368 |
+| Aloha from Hell | 7 | 2015 | Read | Richard Kadrey | Urban Fantasy | 2011 | 416 |
+| Devil Said Bang | 7 | 2015 | Read | Richard Kadrey | Urban Fantasy | 2012 | 400 |
+| Kill City Blues | 7 | 2015 | Read | Richard Kadrey | Urban Fantasy | 2013 | 400 |
 
 ## Rereads
 
