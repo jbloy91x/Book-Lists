@@ -3,7 +3,7 @@
 A running list of every book Josh finishes, with his rating, completion date, and whether he listened or read it.
 
 <!-- STATS -->
-**473 books** · 298 read · 175 listened · Average rating: 7.5/10 (473 rated) · 17 rereads · 240,618 pages
+**474 books** · 298 read · 176 listened · Average rating: 7.5/10 (474 rated) · 17 rereads · 240,875 pages
 <!-- /STATS -->
 
 | Title | Rating (out of 10) | Date completed | Listen/Read | Author | Genre | Published | Pages |
@@ -481,6 +481,7 @@ A running list of every book Josh finishes, with his rating, completion date, an
 | Hexed | 6 | 2013 | Read | Kevin Hearne | Urban Fantasy | 2011 | 320 |
 | Hammered | 6 | 2013 | Read | Kevin Hearne | Urban Fantasy | 2011 | 336 |
 | Tricked | 6 | 2013 | Read | Kevin Hearne | Urban Fantasy | 2012 | 352 |
+| Lord of Light | 2 | 2027-01-01 | Listen | Roger Zelazny | Science Fiction | 1967 | 257 |
 
 ## Rereads
 
