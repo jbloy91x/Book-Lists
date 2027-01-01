@@ -13,7 +13,6 @@ Books to read next. Source tracks where each pick came from: Skippy's recommenda
 | Elantris | Skippy | The one major Cosmere book you haven't read |
 | Shards of Earth | Skippy | Tchaikovsky space opera; Children of Time was a 9 |
 | No Country for Old Men | Skippy | McCarthy; Blood Meridian was a 10 |
-| All the Pretty Horses | Skippy | McCarthy Border Trilogy #1 |
 | The Rage of Dragons | Skippy | African-inspired military epic fantasy |
 | The Fires of Vengeance | Skippy | Sequel to The Rage of Dragons |
 | Recursion | Skippy | Blake Crouch; you've read Dark Matter and Project Hail Mary |
