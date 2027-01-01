@@ -20,13 +20,14 @@ For contrast, 2026 was 35 finishes with only 8 read. The real change isn't volum
 | | Total finishes | Read | Listened | Pages |
 |---|---|---|---|---|
 | Goal | 51 | 33 | 18 | — |
-| So far | 1 | 1 | 0 | 302 |
+| So far | 2 | 1 | 1 | 559 |
 
 ## 2027 finishes
 
 | Title | Rating (out of 10) | Date completed | Listen/Read | Author | Pages |
 |---|---|---|---|---|---|
 | All the Pretty Horses | 9 | 2027-01-01 | Read | Cormac McCarthy | 302 |
+| Lord of Light | 2 | 2027-01-01 | Listen | Roger Zelazny | 257 |
 
 ## Short-book bench
 
