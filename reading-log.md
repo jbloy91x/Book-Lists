@@ -3,7 +3,7 @@
 A running list of every book Josh finishes, with his rating, completion date, and whether he listened or read it.
 
 <!-- STATS -->
-**463 books** · 288 read · 175 listened · Average rating: 7.5/10 (463 rated) · 17 rereads · 237,116 pages
+**464 books** · 289 read · 175 listened · Average rating: 7.5/10 (464 rated) · 17 rereads · 237,418 pages
 <!-- /STATS -->
 
 | Title | Rating (out of 10) | Date completed | Listen/Read | Author | Genre | Published | Pages |
@@ -471,6 +471,7 @@ A running list of every book Josh finishes, with his rating, completion date, an
 | Son of the Black Sword | 7 | 2026-12-19 | Listen | Larry Correia | Epic Fantasy | 2015 | 432 |
 | Between a Rock and a Hard Place | 8 | 2007 | Read | Aron Ralston | Memoir | 2004 | 368 |
 | No Excuses | 8 | 2007 | Read | Kyle Maynard | Memoir | 2005 | 243 |
+| All the Pretty Horses | 9 | 2027-01-01 | Read | Cormac McCarthy | Western | 1992 | 302 |
 
 ## Rereads
 
