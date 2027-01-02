@@ -80,3 +80,4 @@ Books to read next. Source tracks where each pick came from: Skippy's recommenda
 | Neuromancer | Josh | William Gibson; cyberpunk classic, ~270pp, read — Josh started it once but the library copy was due back before he finished; predicted 7–8 |
 | The Crossing | Josh | Cormac McCarthy; Border Trilogy #2, read — Josh asked to add 2027-01-01 while reading All the Pretty Horses |
 | Cities of the Plain | Josh | Cormac McCarthy; Border Trilogy #3, read — Josh asked to add 2027-01-01 while reading All the Pretty Horses |
+| Blood Song | Josh | Anthony Ryan; Raven's Shadow #1, listen, predicted 8-9 — Josh asked 2027-01-01 |
